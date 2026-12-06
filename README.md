@@ -1,4 +1,4 @@
-# Hi, I'm Yvette 👋
+# Hello, I'm Yvette 
 
 Mechanical Engineering student at the **University of Oklahoma** (B.S. expected May 2028) studying how materials deform, atom by atom.
 
