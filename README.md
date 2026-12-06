@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Yvette 👋
 
-<!--
-**nnyvette/nnyvette** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Engineering student at the **University of Oklahoma** (B.S. expected May 2028) studying how materials deform, atom by atom.
 
-Here are some ideas to get you started:
+### What I'm working on
+- **Molecular dynamics research:** LAMMPS simulations of crystalline alloys, computing generalized stacking fault energy (GSFE) on high-performance computing clusters
+- **Agentic orchestration of atomistic simulations:** exploring AI agents that run, organize, and analyze molecular dynamics workflows
+- **Sooner Racing Team:** hands-on vehicle design and build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools
+LAMMPS · Molecular dynamics · HPC · Fusion 360 · CAD · Prototyping · Engineering calculations
+
+### Looking for
+A **Summer 2027 mechanical engineering internship**, anywhere in the U.S.
+
+### Find me
+- Portfolio: [nnyvette.github.io](https://nnyvette.github.io)
+- LinkedIn: [linkedin.com/in/yvette-niyokwizerwa](https://www.linkedin.com/in/yvette-niyokwizerwa)
+- Email: nnyvette3@gmail.com
